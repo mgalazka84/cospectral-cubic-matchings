@@ -1,0 +1,6 @@
+copies,vertices_per_graph,matching_number_G,matching_number_H,barrier_size_H,odd_components_after_deletion_H
+1,32,16,15,5,7
+2,64,32,30,10,14
+3,96,48,45,15,21
+10,320,160,150,50,70
+100,3200,1600,1500,500,700
